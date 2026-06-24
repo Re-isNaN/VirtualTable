@@ -293,3 +293,4 @@ export function VirtualizedTable({ produtos }: { produtos: IProdutos[] }) {
 - [Streams - Documentation](https://nodejs.org/api/stream.html)
 - [Web Socket](https://socket.io/)
 - [Tanstack Virtual](https://tanstack.com/virtual/latest)
+  
